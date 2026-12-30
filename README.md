@@ -1,4 +1,4 @@
-# D4xlenSEC // AEGIS
+# D4xlenSEC //Server
 
 Lightweight self-hosted Debian 13 home server running on an Intel Core i3 with 6 GB RAM. Combines private cloud storage, basic SOC tooling, monitoring, and a Telegram bot powered by DeepSeek AI via OpenRouter.
 
