@@ -1,0 +1,128 @@
+/* D4xlenSEC Cloud — Ultra-Minimalist Dark (Zero Lag) */
+.dark-mode,
+body {
+  --background: #0a0d14;
+  --alt-background: #0e121c;
+  --surfacePrimary: #111622;
+  --surfaceSecondary: #171e2e;
+  --textPrimary: #e5e9f0;
+  --textSecondary: #8b9bb4;
+  --divider: #1f293d;
+}
+
+body,
+.dark-mode body,
+.dark-mode #app {
+  background: #0a0d14 !important;
+  color: #e5e9f0 !important;
+}
+
+/* Login card — tepat di tengah, warna solid minimalis */
+#login {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  display: grid !important;
+  place-items: center !important;
+  padding: 1rem !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  background: #0a0d14 !important;
+}
+
+#login form,
+.login-card {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  margin: 0 auto !important;
+  width: min(360px, 92vw) !important;
+  padding: 2rem 1.8rem 1.6rem !important;
+  background: #111622 !important;
+  border: 1px solid #26324a !important;
+  border-radius: 12px !important;
+  box-sizing: border-box !important;
+}
+
+#login form::before {
+  content: "D4xlenSEC // CLOUD";
+  display: block;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: #00d9ff;
+  margin-bottom: 1rem;
+}
+
+#login img {
+  width: 72px !important;
+  height: 72px !important;
+  margin: 0 auto 0.6rem !important;
+  display: block !important;
+}
+
+#login input,
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background: #0a0d14 !important;
+  border: 1px solid #26324a !important;
+  border-radius: 8px !important;
+  color: #e5e9f0 !important;
+}
+
+#login input:focus,
+.dark-mode input:focus,
+.dark-mode select:focus,
+.dark-mode textarea:focus {
+  outline: none !important;
+  border-color: #00d9ff !important;
+}
+
+#login button,
+#login .button,
+.dark-mode .button--blue {
+  background: #7c3aed !important;
+  border: none !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+#login button:hover,
+#login .button:hover,
+.dark-mode .button--blue:hover {
+  background: #6d28d9 !important;
+}
+
+/* Dashboard bersih & ringan */
+.dark-mode header,
+.dark-mode #main-sidebar,
+.dark-mode nav,
+.dark-mode aside {
+  background: #0e121c !important;
+  border-color: #1f293d !important;
+}
+
+.dark-mode .card,
+.dark-mode .prompt {
+  background: #111622 !important;
+  border: 1px solid #1f293d !important;
+  border-radius: 10px !important;
+}
+
+.dark-mode .item[data-dir="true"],
+.dark-mode .listing-item[data-dir="true"] {
+  background: #111622 !important;
+  border: 1px solid #1f293d !important;
+  border-radius: 10px !important;
+}
+
+.dark-mode .item:hover,
+.dark-mode .listing-item:hover {
+  background: #171e2e !important;
+  border-color: #00d9ff !important;
+}
