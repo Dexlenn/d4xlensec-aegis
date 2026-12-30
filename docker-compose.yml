@@ -1,0 +1,12 @@
+services:
+  filebrowser-quantum:
+    image: ghcr.io/gtsteffaniak/filebrowser:stable
+    container_name: filebrowser-quantum
+    restart: unless-stopped
+    mem_limit: 256m
+    ports:
+      - "8082:80"
+    volumes:
+      - /opt/fb-quantum/data:/home/filebrowser/data
+      - /mnt/hdd_35/cloud_data:/srv/hdd_35
+      - /mnt/hdd_25/cloud_data:/srv/hdd_25
