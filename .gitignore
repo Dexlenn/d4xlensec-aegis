@@ -1,0 +1,9 @@
+.env
+*.env
+*.db
+*.sqlite
+*.sqlite-*
+*.bak*
+*.key
+*.pem
+config.yaml
