@@ -28,3 +28,13 @@ I wanted a practical, low-power setup that can be shut down when not needed, wit
 ## Next Steps
 - Automated scheduled backups (`rsync`) between both external HDDs
 - Add CrowdSec `nginx` and `http-cve` collections when publishing web services
+
+<img width="1225" height="955" alt="Screenshot 2026-12-30 115642" src="https://github.com/user-attachments/assets/52ec492d-bed8-4a4c-97e2-713b43ca259b" />
+<img width="1755" height="909" alt="Screenshot 2026-12-30 115331" src="https://github.com/user-attachments/assets/65e9f514-3832-45e1-b34a-fa42ac0f8c56" />
+<img width="1651" height="872" alt="Screenshot 2026-12-30 115215" src="https://github.com/user-attachments/assets/f9d1b31f-22b1-4c29-802c-b44e90326ddd" />
+<img width="1859" height="870" alt="Screenshot 2026-12-30 115145" src="https://github.com/user-attachments/assets/4d40be0c-447b-4d4f-9217-a3698ecfd9aa" />
+<img width="1502" height="918" alt="Screenshot 2026-12-30 115132" src="https://github.com/user-attachments/assets/9acbc38a-42de-4a84-88d8-ba0a6b4b7509" />
+<img width="1574" height="758" alt="Screenshot 2026-12-30 115114" src="https://github.com/user-attachments/assets/66d15d6e-0f77-4f56-b635-beba69b29093" />
+<img width="1803" height="891" alt="Screenshot 2026-12-30 115054" src="https://github.com/user-attachments/assets/76a31be2-b062-4c14-a62d-8a4c53a916fb" />
+
+
