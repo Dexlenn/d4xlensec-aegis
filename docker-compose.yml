@@ -1,43 +1,12 @@
 services:
-  dozzle:
-    image: amir20/dozzle:latest
-    container_name: dozzle
+  filebrowser-quantum:
+    image: ghcr.io/gtsteffaniak/filebrowser:stable
+    container_name: filebrowser-quantum
     restart: unless-stopped
+    mem_limit: 256m
     ports:
-      - "8888:8080"
+      - "8082:80"
     volumes:
-      - /var/run/docker.sock:/var/run/docker.sock:ro
-    mem_limit: 64m
-
-  beszel:
-    image: henrygd/beszel:latest
-    container_name: beszel
-    restart: unless-stopped
-    ports:
-      - "8090:8090"
-    volumes:
-      - ./beszel_data:/beszel_data
-    mem_limit: 128m
-
-  uptime-kuma:
-    image: louislam/uptime-kuma:1
-    container_name: uptime-kuma
-    restart: unless-stopped
-    ports:
-      - "3001:3001"
-    volumes:
-      - ./uptime_data:/app/data
-    mem_limit: 128m
-
-  npm:
-    image: jc21/nginx-proxy-manager:latest
-    container_name: npm
-    restart: unless-stopped
-    ports:
-      - "80:80"
-      - "81:81"
-      - "443:443"
-    volumes:
-      - ./npm_data:/data
-      - ./npm_letsencrypt:/etc/letsencrypt
-    mem_limit: 192m
+      - /opt/fb-quantum/data:/home/filebrowser/data
+      - /mnt/hdd_35/cloud_data:/srv/hdd_35
+      - /mnt/hdd_25/cloud_data:/srv/hdd_25
